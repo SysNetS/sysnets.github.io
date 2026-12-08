@@ -27,7 +27,7 @@ permalink: /team/
 <div class="col-sm-6 clearfix">
   <img src="{{ site.url }}{{ site.baseurl }}/images/teampic/{{ member.photo }}" class="img-responsive" width="140px" style="float: left" />
   <h4>{{ member.name }}</h4>
-  <i>{{ member.info }} {% if member.link %}<b>[<a href="{{member.link}}" target="_blank">Homepage</a>]</b>{% endif %}
+  <i>{{ member.info }} {% if member.link %}<b>[<a href="{{member.link}}" target="_blank">Homepage</a>]</b>{% endif %} {% if member.cv %}<b>[<a href="{{ site.url }}{{ site.baseurl }}/docs/{{ member.cv }}" target="_blank">CV</a>]</b>{% endif %}
   <br>email: {{ member.email }}</i>
 
   {% if member.number_rec > 0 %}
@@ -142,7 +142,7 @@ permalink: /team/
 <div class="col-sm-6 clearfix">
   <img src="{{ site.url }}{{ site.baseurl }}/images/teampic/{{ member.photo }}" class="img-responsive" width="140px" style="float: left" />
   <h4>{{ member.name }}</h4>
-  <i>{{ member.info }} {% if member.link %}<b>[<a href="{{member.link}}" target="_blank">Homepage</a>]</b>{% endif %}
+  <i>{{ member.info }} {% if member.link %}<b>[<a href="{{member.link}}" target="_blank">Homepage</a>]</b>{% endif %} {% if member.cv %}<b>[<a href="{{ site.url }}{{ site.baseurl }}/docs/{{ member.cv }}" target="_blank">CV</a>]</b>{% endif %}
   <br>email: {{ member.email }}</i>
 
   {% if member.number_rec > 0 %}
